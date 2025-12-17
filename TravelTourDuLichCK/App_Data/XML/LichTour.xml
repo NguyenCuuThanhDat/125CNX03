@@ -1,0 +1,151 @@
+<?xml version="1.0" standalone="yes"?>
+<ExportData>
+  <xs:schema id="ExportData" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="ExportData" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="BangLichTour">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaLich" type="xs:int" minOccurs="0" />
+                <xs:element name="MaTour" type="xs:int" minOccurs="0" />
+                <xs:element name="NgayKhoiHanh" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="TongSoCho" type="xs:int" minOccurs="0" />
+                <xs:element name="SoChoTrong" type="xs:int" minOccurs="0" />
+                <xs:element name="GiaMoiNguoi" type="xs:decimal" minOccurs="0" />
+                <xs:element name="NgayTao" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="NgayCapNhat" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <BangLichTour>
+    <MaLich>1</MaLich>
+    <MaTour>1</MaTour>
+    <NgayKhoiHanh>2025-12-27T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>30</TongSoCho>
+    <SoChoTrong>30</SoChoTrong>
+    <GiaMoiNguoi>3500000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>2</MaLich>
+    <MaTour>1</MaTour>
+    <NgayKhoiHanh>2026-01-06T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>25</TongSoCho>
+    <SoChoTrong>25</SoChoTrong>
+    <GiaMoiNguoi>3500000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>3</MaLich>
+    <MaTour>2</MaTour>
+    <NgayKhoiHanh>2025-12-22T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>20</TongSoCho>
+    <SoChoTrong>20</SoChoTrong>
+    <GiaMoiNguoi>4500000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>4</MaLich>
+    <MaTour>2</MaTour>
+    <NgayKhoiHanh>2026-01-26T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>20</TongSoCho>
+    <SoChoTrong>20</SoChoTrong>
+    <GiaMoiNguoi>4500000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>5</MaLich>
+    <MaTour>3</MaTour>
+    <NgayKhoiHanh>2026-01-01T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>35</TongSoCho>
+    <SoChoTrong>35</SoChoTrong>
+    <GiaMoiNguoi>3200000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>6</MaLich>
+    <MaTour>4</MaTour>
+    <NgayKhoiHanh>2025-12-24T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>25</TongSoCho>
+    <SoChoTrong>25</SoChoTrong>
+    <GiaMoiNguoi>3800000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>7</MaLich>
+    <MaTour>4</MaTour>
+    <NgayKhoiHanh>2026-01-11T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>30</TongSoCho>
+    <SoChoTrong>30</SoChoTrong>
+    <GiaMoiNguoi>3800000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>8</MaLich>
+    <MaTour>5</MaTour>
+    <NgayKhoiHanh>2025-12-29T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>28</TongSoCho>
+    <SoChoTrong>28</SoChoTrong>
+    <GiaMoiNguoi>4200000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>9</MaLich>
+    <MaTour>5</MaTour>
+    <NgayKhoiHanh>2026-01-21T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>28</TongSoCho>
+    <SoChoTrong>28</SoChoTrong>
+    <GiaMoiNguoi>4200000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>10</MaLich>
+    <MaTour>6</MaTour>
+    <NgayKhoiHanh>2025-12-27T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>20</TongSoCho>
+    <SoChoTrong>20</SoChoTrong>
+    <GiaMoiNguoi>5000000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>11</MaLich>
+    <MaTour>6</MaTour>
+    <NgayKhoiHanh>2026-01-31T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>20</TongSoCho>
+    <SoChoTrong>20</SoChoTrong>
+    <GiaMoiNguoi>5200000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>12</MaLich>
+    <MaTour>7</MaTour>
+    <NgayKhoiHanh>2026-01-04T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>24</TongSoCho>
+    <SoChoTrong>24</SoChoTrong>
+    <GiaMoiNguoi>4700000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>13</MaLich>
+    <MaTour>8</MaTour>
+    <NgayKhoiHanh>2025-12-22T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>35</TongSoCho>
+    <SoChoTrong>35</SoChoTrong>
+    <GiaMoiNguoi>2500000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+  <BangLichTour>
+    <MaLich>14</MaLich>
+    <MaTour>8</MaTour>
+    <NgayKhoiHanh>2026-01-08T00:00:00+07:00</NgayKhoiHanh>
+    <TongSoCho>35</TongSoCho>
+    <SoChoTrong>35</SoChoTrong>
+    <GiaMoiNguoi>2500000.00</GiaMoiNguoi>
+    <NgayTao>2025-12-17T15:18:20.3123319+07:00</NgayTao>
+  </BangLichTour>
+</ExportData>

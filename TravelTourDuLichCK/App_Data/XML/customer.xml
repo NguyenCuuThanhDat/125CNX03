@@ -1,0 +1,5 @@
+<customers>
+	<customer ccode="C01" cname="Đặng Quỳnh Anh" address="Hanoi" />
+	<customer ccode="C02" cname="Nguyễn Văn A" address="HCM" />
+	<customer ccode="C03" cname="Trần Thị B" address="Da Nang" />
+</customers>
