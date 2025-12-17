@@ -1,0 +1,106 @@
+<?xml version="1.0" standalone="yes"?>
+<ExportData>
+  <xs:schema id="ExportData" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="ExportData" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="BangDatTour">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaDatTour" type="xs:int" minOccurs="0" />
+                <xs:element name="MaLich" type="xs:int" minOccurs="0" />
+                <xs:element name="MaKhachHang" type="xs:int" minOccurs="0" />
+                <xs:element name="SoNguoi" type="xs:int" minOccurs="0" />
+                <xs:element name="TongTien" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TrangThai" type="xs:string" minOccurs="0" />
+                <xs:element name="NgayTao" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="NgayCapNhat" type="xs:dateTime" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <BangDatTour>
+    <MaDatTour>1</MaDatTour>
+    <MaLich>2</MaLich>
+    <MaKhachHang>7</MaKhachHang>
+    <SoNguoi>3</SoNguoi>
+    <TongTien>10500000.00</TongTien>
+    <TrangThai>Paid</TrangThai>
+    <NgayTao>2025-12-10T14:20:33.6229705+07:00</NgayTao>
+  </BangDatTour>
+  <BangDatTour>
+    <MaDatTour>2</MaDatTour>
+    <MaLich>2</MaLich>
+    <MaKhachHang>7</MaKhachHang>
+    <SoNguoi>3</SoNguoi>
+    <TongTien>10500000.00</TongTien>
+    <TrangThai>Pending</TrangThai>
+    <NgayTao>2025-12-10T15:31:48.0015327+07:00</NgayTao>
+  </BangDatTour>
+  <BangDatTour>
+    <MaDatTour>3</MaDatTour>
+    <MaLich>4</MaLich>
+    <MaKhachHang>7</MaKhachHang>
+    <SoNguoi>3</SoNguoi>
+    <TongTien>13500000.00</TongTien>
+    <TrangThai>Approved</TrangThai>
+    <NgayTao>2025-12-10T15:32:27.8108598+07:00</NgayTao>
+  </BangDatTour>
+  <BangDatTour>
+    <MaDatTour>4</MaDatTour>
+    <MaLich>2</MaLich>
+    <MaKhachHang>7</MaKhachHang>
+    <SoNguoi>2</SoNguoi>
+    <TongTien>7000000.00</TongTien>
+    <TrangThai>Paid</TrangThai>
+    <NgayTao>2025-12-10T15:37:45.5070794+07:00</NgayTao>
+  </BangDatTour>
+  <BangDatTour>
+    <MaDatTour>5</MaDatTour>
+    <MaLich>2</MaLich>
+    <MaKhachHang>7</MaKhachHang>
+    <SoNguoi>3</SoNguoi>
+    <TongTien>10500000.00</TongTien>
+    <TrangThai>Paid</TrangThai>
+    <NgayTao>2025-12-10T15:38:13.972381+07:00</NgayTao>
+  </BangDatTour>
+  <BangDatTour>
+    <MaDatTour>6</MaDatTour>
+    <MaLich>5</MaLich>
+    <MaKhachHang>7</MaKhachHang>
+    <SoNguoi>15</SoNguoi>
+    <TongTien>48000000.00</TongTien>
+    <TrangThai>Canceled</TrangThai>
+    <NgayTao>2025-12-10T15:42:25.6353234+07:00</NgayTao>
+  </BangDatTour>
+  <BangDatTour>
+    <MaDatTour>7</MaDatTour>
+    <MaLich>1</MaLich>
+    <MaKhachHang>7</MaKhachHang>
+    <SoNguoi>2</SoNguoi>
+    <TongTien>7000000.00</TongTien>
+    <TrangThai>Canceled</TrangThai>
+    <NgayTao>2025-12-10T16:00:22.9506018+07:00</NgayTao>
+  </BangDatTour>
+  <BangDatTour>
+    <MaDatTour>8</MaDatTour>
+    <MaLich>1</MaLich>
+    <MaKhachHang>7</MaKhachHang>
+    <SoNguoi>6</SoNguoi>
+    <TongTien>21000000.00</TongTien>
+    <TrangThai>Approved</TrangThai>
+    <NgayTao>2025-12-11T15:35:24.3349276+07:00</NgayTao>
+  </BangDatTour>
+  <BangDatTour>
+    <MaDatTour>9</MaDatTour>
+    <MaLich>3</MaLich>
+    <MaKhachHang>7</MaKhachHang>
+    <SoNguoi>3</SoNguoi>
+    <TongTien>13500000.00</TongTien>
+    <TrangThai>Paid</TrangThai>
+    <NgayTao>2025-12-11T15:47:35.9442783+07:00</NgayTao>
+  </BangDatTour>
+</ExportData>

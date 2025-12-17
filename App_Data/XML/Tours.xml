@@ -1,0 +1,66 @@
+<?xml version="1.0" standalone="yes"?>
+<ExportData>
+  <xs:schema id="ExportData" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="ExportData" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="BangTour">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="MaTour" type="xs:int" minOccurs="0" />
+                <xs:element name="TieuDe" type="xs:string" minOccurs="0" />
+                <xs:element name="MoTaNgan" type="xs:string" minOccurs="0" />
+                <xs:element name="MoTaChiTiet" type="xs:string" minOccurs="0" />
+                <xs:element name="GiaCoBan" type="xs:decimal" minOccurs="0" />
+                <xs:element name="TaoBoi" type="xs:int" minOccurs="0" />
+                <xs:element name="NgayTao" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="NgayCapNhat" type="xs:dateTime" minOccurs="0" />
+                <xs:element name="KichHoat" type="xs:boolean" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+    </xs:element>
+  </xs:schema>
+  <BangTour>
+    <MaTour>1</MaTour>
+    <TieuDe>Tour Ha Long 3N2D</TieuDe>
+    <MoTaNgan>Tham quan Vinh Ha Long, hang dong, du thuyen 3 ngay 2 dem</MoTaNgan>
+    <MoTaChiTiet>Lich trinh day du: ...</MoTaChiTiet>
+    <GiaCoBan>3500000.00</GiaCoBan>
+    <TaoBoi>2</TaoBoi>
+    <NgayTao>2025-12-05T14:05:14.6124119+07:00</NgayTao>
+    <KichHoat>true</KichHoat>
+  </BangTour>
+  <BangTour>
+    <MaTour>2</MaTour>
+    <TieuDe>Tour Da Nang - Hoi An 4N3D</TieuDe>
+    <MoTaNgan>Kham pha Da Nang, Hoi An, Ba Na Hills</MoTaNgan>
+    <MoTaChiTiet>Lich trinh day du: ...</MoTaChiTiet>
+    <GiaCoBan>4500000.00</GiaCoBan>
+    <TaoBoi>3</TaoBoi>
+    <NgayTao>2025-12-05T14:05:14.6124119+07:00</NgayTao>
+    <KichHoat>true</KichHoat>
+  </BangTour>
+  <BangTour>
+    <MaTour>3</MaTour>
+    <TieuDe>Tour Nha Trang 3N2D</TieuDe>
+    <MoTaNgan>Tam bien, lan ngam san ho, cau muc dem</MoTaNgan>
+    <MoTaChiTiet>Lich trinh day du: ...</MoTaChiTiet>
+    <GiaCoBan>3200000.00</GiaCoBan>
+    <TaoBoi>6</TaoBoi>
+    <NgayTao>2025-12-05T14:05:14.6124119+07:00</NgayTao>
+    <KichHoat>true</KichHoat>
+  </BangTour>
+  <BangTour>
+    <MaTour>1002</MaTour>
+    <TieuDe>Núi Thành</TieuDe>
+    <MoTaNgan>acxzv</MoTaNgan>
+    <MoTaChiTiet />
+    <GiaCoBan>2000000.00</GiaCoBan>
+    <TaoBoi>2</TaoBoi>
+    <NgayTao>2025-12-11T15:45:33.7215333+07:00</NgayTao>
+    <KichHoat>true</KichHoat>
+  </BangTour>
+</ExportData>
